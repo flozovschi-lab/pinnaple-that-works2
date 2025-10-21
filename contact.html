@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pineapple — Contact</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.svg" alt="Pineapple logo" class="logo"/>
+        <span class="text">Pineapple</span>
+      </a>
+      <nav class="nav">
+        <a href="products.html">Products</a>
+        <a href="phones.html">Phones</a>
+        <a href="laptops.html">Laptops</a>
+        <a href="tablets.html">Tablets</a>
+        <a href="watches.html">Watches</a>
+        <a href="accessories.html">Accessories</a>
+        <a href="compare.html">Compare</a>
+        <a href="support.html">Support</a>
+        <a href="stores.html">Stores</a>
+        <a href="newsroom.html">Newsroom</a>
+        <a href="careers.html">Careers</a>
+        <a href="contact.html" class="btn-ghost">Contact</a>
+    </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="kicker">Pineapple</p>
+          <h1>Contact us</h1>
+          <p class="lead">Questions, partnerships, or press — we’d love to hear from you.</p>
+          <div class="hero-ctas">
+            <a class="btn" href="buy.html">Buy</a>
+            <a class="btn-ghost" href="compare.html">Compare</a>
+          </div>
+        </div>
+        <div class="card"><img src="assets/img/materials.svg" alt=""></div>
+      </div>
+    </section>
+    
+        <section class='section'>
+          <div class='container card'>
+            <h3>Message</h3>
+            <p class='note'>For demo purposes, this form is static.</p>
+            <form>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+                <input required placeholder="First name" style="padding:12px;border:1px solid var(--line);border-radius:10px">
+                <input required placeholder="Last name" style="padding:12px;border:1px solid var(--line);border-radius:10px">
+              </div>
+              <input type="email" required placeholder="Email" style="margin-top:12px;padding:12px;border:1px solid var(--line);border-radius:10px;width:100%">
+              <textarea rows="4" placeholder="Message" style="margin-top:12px;padding:12px;border:1px solid var(--line);border-radius:10px;width:100%"></textarea>
+              <button class="btn" style="margin-top:12px">Send</button>
+            </form>
+          </div>
+        </section>
+        
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="y"></span> Pineapple</div>
+      <div class="note"><a href="support.html">Support</a> · <a href="contact.html">Contact</a></div>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
